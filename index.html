@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RichB4Death | KWORLD</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:linear-gradient(135deg,#000,#1b1b1b,#111);
+    color:#fff;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+    animation:fadeIn 2s ease;
+}
+
+h1{
+    font-size:5rem;
+    font-weight:900;
+    letter-spacing:8px;
+    text-transform:uppercase;
+}
+
+.line{
+    width:180px;
+    height:4px;
+    background:#FFD700;
+    margin:25px auto;
+    border-radius:5px;
+}
+
+h2{
+    font-size:1.8rem;
+    color:#FFD700;
+    letter-spacing:10px;
+    font-weight:500;
+    margin-bottom:20px;
+}
+
+p{
+    max-width:600px;
+    margin:auto;
+    color:#cfcfcf;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+button{
+    margin-top:40px;
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    background:#FFD700;
+    color:#000;
+    font-size:1rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 20px rgba(255,215,0,.6);
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>RichB4Death</h1>
+
+    <div class="line"></div>
+
+    <h2>KWORLD</h2>
+
+    <p>
+        Building a legacy through music, creativity, culture, and ambition.
+        RichB4Death represents the vision.
+        <br><br>
+        <strong>KWORLD</strong> is the movement.
+    </p>
+
+    <button onclick="alert('Welcome to RichB4Death • KWORLD')">
+        Enter KWORLD
+    </button>
+
+</div>
+
+</body>
+</html>
